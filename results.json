@@ -1,0 +1,49 @@
+{
+ "by_kind": {
+  "postcode and country": {
+   "n": 11994,
+   "right": 11988,
+   "wrong": 3,
+   "asks": 3,
+   "right_pct": 99.9,
+   "wrong_pct": 0.0,
+   "asks_pct": 0.0
+  },
+  "no postcode": {
+   "n": 3015,
+   "right": 2178,
+   "wrong": 2,
+   "asks": 835,
+   "right_pct": 72.2,
+   "wrong_pct": 0.1,
+   "asks_pct": 27.7
+  },
+  "no country": {
+   "n": 3027,
+   "right": 1,
+   "wrong": 3,
+   "asks": 3023,
+   "right_pct": 0.0,
+   "wrong_pct": 0.1,
+   "asks_pct": 99.9
+  },
+  "town misspelt": {
+   "n": 1964,
+   "right": 128,
+   "wrong": 42,
+   "asks": 1794,
+   "right_pct": 6.5,
+   "wrong_pct": 2.1,
+   "asks_pct": 91.3
+  }
+ },
+ "total": {
+  "n": 20000,
+  "right": 14295,
+  "wrong": 50,
+  "asks": 5655,
+  "right_pct": 71.5,
+  "wrong_pct": 0.2,
+  "asks_pct": 28.3
+ }
+}

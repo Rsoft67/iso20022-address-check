@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pacs.008.001.08"><FIToFICstmrCdtTrf>
+<CdtTrfTxInf><PmtId><EndToEndId>INV-1001</EndToEndId></PmtId>
+ <Dbtr><Nm>Example Watches SA</Nm><PstlAdr><StrtNm>Rue du Lac</StrtNm><BldgNb>4</BldgNb><PstCd>1207</PstCd><TwnNm>Genève</TwnNm><Ctry>CH</Ctry></PstlAdr></Dbtr>
+ <Cdtr><Nm>Example Parts GmbH</Nm><PstlAdr><TwnNm>Hamburg</TwnNm><Ctry>DE</Ctry><AdrLine>Hafenstrasse 12</AdrLine></PstlAdr></Cdtr></CdtTrfTxInf>
+<CdtTrfTxInf><PmtId><EndToEndId>INV-1002</EndToEndId></PmtId>
+ <Dbtr><Nm>Example Watches SA</Nm><PstlAdr><TwnNm>Genève</TwnNm><Ctry>CH</Ctry></PstlAdr></Dbtr>
+ <Cdtr><Nm>Example Pelli SA</Nm><PstlAdr><AdrLine>Via Milano 7</AdrLine><AdrLine>6900 Lugano</AdrLine><AdrLine>Svizzera</AdrLine></PstlAdr></Cdtr></CdtTrfTxInf>
+<CdtTrfTxInf><PmtId><EndToEndId>INV-1003</EndToEndId></PmtId>
+ <Dbtr><Nm>Example Watches SA</Nm><PstlAdr><TwnNm>Genève</TwnNm><Ctry>CH</Ctry></PstlAdr></Dbtr>
+ <Cdtr><Nm>Example Druck</Nm><PstlAdr><Ctry>DE</Ctry><AdrLine>Postfach 100</AdrLine></PstlAdr></Cdtr></CdtTrfTxInf>
+<CdtTrfTxInf><PmtId><EndToEndId>INV-1004</EndToEndId></PmtId>
+ <Dbtr><Nm>Example Soie SARL</Nm><PstlAdr><AdrLine>12 rue de Paris</AdrLine><AdrLine>69002 LYON FR</AdrLine></PstlAdr></Dbtr>
+ <Cdtr><Nm>Example Watches SA</Nm><PstlAdr><TwnNm>Genève</TwnNm><Ctry>CH</Ctry></PstlAdr></Cdtr></CdtTrfTxInf>
+</FIToFICstmrCdtTrf></Document>
